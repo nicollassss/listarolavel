@@ -1,3 +1,26 @@
-# listarolavel
-App Android feito em Kotlin com Jetpack Compose que exibe uma lista de afirmações motivacionais em cards modernos, com imagens, títulos, descrições e badges de destaque.
-<img width="1919" height="986" alt="image" src="https://github.com/user-attachments/assets/8198d436-dac3-479f-a855-430dcd6aa5cc" />
+Affirmations App - Intermediate Code
+================================
+
+Intermediate code for the Android Basics with Compose: Affirmations app.
+
+
+Introduction
+------------
+The Affirmations app contains a scrollable list of 10 cards.
+
+
+Pre-requisites
+--------------
+* Familiarity with Lists in Kotlin
+* Experience building layouts with Jetpack Compose
+* Experience running apps on a device or emulator
+
+
+Getting Started
+---------------
+1. Install Android Studio, if you don't already have it.
+2. Download the sample.
+3. Import the sample into Android Studio.
+4. Build and run the sample.
+
+All photos by Romain Guy. All photos are licensed under CC0 https://creativecommons.org/share-your-work/public-domain/cc0/
